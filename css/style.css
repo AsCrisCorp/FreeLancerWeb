@@ -1,0 +1,28 @@
+:root {
+	--blanco: #fff;
+	--oscuro: #212121;
+	--primario: #1abc9c;
+	--secundario: #34495e;
+	--gris: #95a5a6;
+
+}
+
+html {
+	font-size: 62.5%;
+}
+body {
+	font-size: 1.6rem;
+	font-family: "Krub", sans-serif;
+}
+.titulo {
+	text-align: center;
+	font-size: 3.8rem;
+	color: var(--primario);
+
+
+	font-weight: 700;
+	font-style: normal;
+}
+.titulo span {
+	font-size: 2rem;
+}
