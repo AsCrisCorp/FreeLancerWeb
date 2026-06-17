@@ -6,8 +6,8 @@
 	<title>Ascris - Corp | Software Developer </title>
 	<link rel="stylesheet" href="css/normalize.css">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 
 </head>
@@ -81,28 +81,38 @@
 	
 
 		<!-- Sección de Contacto -->
-		<section>
+		<section >
 			<h2>Contacto</h2>
-			<form action="">
+			<form action="" class="formulario">
 				<fieldset>
 					<legend>Contactanos llenando todos los campos</legend>
 
-					<div>
-						<label for="">Nombre :</label>
-						<input type="text" placeholder="Ingresa tu Nombre">
-					</div>
-	 
-					<div>
-						<label for="">Telefono :</label>
-						<input type="tel" placeholder="ingresa tu telefono">
-					</div>
-					<label for="">Correo :</label>
-					<input type="email" placeholder="Ingresa tu correo">
+					<div class="contenedor-campos">
+						<div class="campo">
+							<label for="">Nombre :</label>
+							<input type="text" placeholder="Ingresa tu Nombre">
+						</div>
+		 
+						<div class="campo">
+							<label for="">Telefono :</label>
+							<input type="tel" placeholder="ingresa tu telefono">
+						</div>
 
-					<label for="">Mensaje :</label>
-					<textarea name="" id=""></textarea>
+						<div class="campo">
+							<label for="">Correo :</label>
+							<input type="email" placeholder="Ingresa tu correo">
+						</div>
 
-					<input type="submit" value="enviar">
+						<div class="campo">
+							<label for="">Mensaje :</label>
+							<textarea name="" id=""></textarea>
+						</div>
+
+					</div> <!-- contenedor de los campos  -->
+					
+					<div>
+						<input type="submit" value="enviar">
+					</div>
 				</fieldset>
 			</form>
 		</section>
